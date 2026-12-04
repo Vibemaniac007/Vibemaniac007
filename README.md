@@ -46,7 +46,7 @@ I am currently seeking a **mandatory internship** in control engineering, automa
   <img src="https://raw.githubusercontent.com/Vibemaniac007/hackathon-portfolio/main/docs/screenshots/overview.jpg" alt="PraxisPulse dashboard" width="49%">
 </p>
 
-**Also took part:** [Siemens Healthineers Robotics and AI Hackathon 2026](https://innovation.siemens-healthineers.com/shift/robotics-and-ai-hackathon-2026/overview) (Erlangen, 22–24 October 2026), where our team built a [robot patient companion](https://github.com/Vibemaniac007/hackathon-portfolio/tree/main/patient-companion) for CT examinations.
+**Also took part:** [Siemens Healthineers Robotics and AI Hackathon 2026](https://innovation.siemens-healthineers.com/shift/robotics-and-ai-hackathon-2026/overview) (Erlangen, 22–24 October 2026), where our team built a [robot patient companion](https://github.com/Vibemaniac007/hackathon-portfolio/tree/main/patient-companion) for CT examinations. I worked on the backend and frontend development.
 
 ## Public Repositories
 
