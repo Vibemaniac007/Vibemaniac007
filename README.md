@@ -39,14 +39,28 @@ I am currently seeking a **mandatory internship** in control engineering, automa
 
 ## 🏆 Hackathons
 
-**Best Technical Solution, Healthcare Hackathon Bayern 2026 (Munich).** Our team won with [PraxisPulse](https://github.com/Vibemaniac007/hackathon-portfolio), a crisis-communication app and live dashboard for medical practices. I worked on the complete backend and frontend development.
+**Best Technical Solution, Healthcare Hackathon Bayern 2026 (Munich).** Our team won with [PraxisPulse](https://github.com/Vibemaniac007/hackathon-portfolio), a crisis-communication app and live dashboard for medical practices.
+
+My part was the complete backend and frontend development:
+
+- **API and backend:** Contract-first REST API (OpenAPI, code generation) in Java 21 and Quarkus, with Hibernate Panache on H2 for development and a PostgreSQL production profile.
+- **Messaging and status:** Endpoints for surveys, information messages, answers, disruption reports, notes and a per-practice activity timeline.
+- **Sign-in:** PBKDF2-SHA256 password hashing, bearer tokens stored only as hashes, and account blocking that revokes devices.
+- **Crisis map:** MapLibre GL map with clustering and heat layers, radius-based incident targeting and a 1 km watch zone.
+- **Dashboard and apps:** Vanilla JavaScript dashboard with district and specialty statistics, German/English and dark mode, plus the practice app in Flutter and as a web app.
 
 <p>
   <img src="https://raw.githubusercontent.com/Vibemaniac007/hackathon-portfolio/main/docs/photos/team-award.jpg" alt="The winning team with the award" width="49%">
   <img src="https://raw.githubusercontent.com/Vibemaniac007/hackathon-portfolio/main/docs/screenshots/overview.jpg" alt="PraxisPulse dashboard" width="49%">
 </p>
 
-**Also took part:** [Siemens Healthineers Robotics and AI Hackathon 2026](https://innovation.siemens-healthineers.com/shift/robotics-and-ai-hackathon-2026/overview) (Erlangen, 22–24 October 2026), where our team built a [robot patient companion](https://github.com/Vibemaniac007/hackathon-portfolio/tree/main/patient-companion) for CT examinations. I worked on the backend and frontend development.
+**Also took part:** [Siemens Healthineers Robotics and AI Hackathon 2026](https://innovation.siemens-healthineers.com/shift/robotics-and-ai-hackathon-2026/overview) (Erlangen, 22–24 October 2026), where our team built a [robot patient companion](https://github.com/Vibemaniac007/hackathon-portfolio/tree/main/patient-companion) for CT examinations. My part was backend and frontend development:
+
+- **Console server:** Dependency-light Python HTTP server with threaded camera workers, MJPEG video streams, a JSON state API and key-protected HTTPS access on the local network.
+- **Escort logic:** State machine covering consent, identification, staff confirm or reject (three attempts), guiding, patient-lost alarm and help requests.
+- **Perception:** On-device face detection (YuNet) and recognition (SFace) with OpenCV, using a cosine threshold plus a top-two margin, and frame-by-frame target following.
+- **Screens:** Staff console and patient screen in plain JavaScript, with browser camera capture and spoken prompts.
+- **Privacy and limits:** Face templates stay in memory and are deleted at trip end. Robot motion and the gateway are simulated.
 
 ## Public Repositories
 
