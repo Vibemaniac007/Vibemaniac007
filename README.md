@@ -7,7 +7,7 @@
 M.Sc. Autonomy Technologies student at  
 **Friedrich-Alexander-Universität Erlangen-Nürnberg**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-View%20Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://anandilliveettilsuresh.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View%20Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://anandilliveettilsureshh.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anandislinked)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anand.illiveettil.suresh@gmail.com)
 
@@ -34,6 +34,27 @@ My work combines:
 - System integration, testing and validation
 
 I am currently seeking a **mandatory internship** in control engineering, automation, robotics, systems engineering, simulation, or test and validation.
+
+---
+
+## 🏆 Hackathon Win
+
+**Best Technical Solution, Healthcare Hackathon Bayern 2026 (Munich).** I was a member of the winning team behind [PraxisPulse](https://github.com/Vibemaniac007/hackathon-portfolio), a crisis-communication app and live dashboard for medical practices.
+
+<p>
+  <img src="https://raw.githubusercontent.com/Vibemaniac007/hackathon-portfolio/main/docs/photos/team-award.jpg" alt="The winning team with the award" width="49%">
+  <img src="https://raw.githubusercontent.com/Vibemaniac007/hackathon-portfolio/main/docs/screenshots/overview.jpg" alt="PraxisPulse dashboard" width="49%">
+</p>
+
+## Public Repositories
+
+| Repository | What it is |
+|---|---|
+| [hackathon-portfolio](https://github.com/Vibemaniac007/hackathon-portfolio) | Two healthcare hackathon prototypes: crisis dashboard and robot patient companion |
+| [maglev-mpc-simulink](https://github.com/Vibemaniac007/maglev-mpc-simulink) | Model predictive control of magnetic levitation |
+| [fdms-system](https://github.com/Vibemaniac007/fdms-system) | Reconstruction of our face-mask detection and sanitisation project |
+| [ai-job-application-assistant](https://github.com/Vibemaniac007/ai-job-application-assistant) | Template for AI-assisted job applications |
+| [hgs-seminar-documents](https://github.com/Vibemaniac007/hgs-seminar-documents) | Seminar presentation and report on predictive gait simulation |
 
 ---
 
@@ -115,7 +136,7 @@ Current work includes:
 
 ### Computer Vision-Based Safety Monitoring System
 
-- Developed a face-mask detection and sanitation system.
+- Developed a face-mask detection and sanitation system in a team of three.
 - Integrated body-temperature sensing and occupancy monitoring.
 - Applied computer vision to improve compliance with workplace safety requirements.
 - Connected sensing, detection and user-interface components into a complete prototype.
@@ -240,29 +261,13 @@ Bachelor's thesis:
 
 ---
 
-## GitHub Activity
-
-<div align="center">
-
-![Anand's GitHub stats](https://github-readme-stats.vercel.app/api?username=Vibemaniac007&show_icons=true&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vibemaniac007&layout=compact&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Vibemaniac007&hide_border=true)
-
-</div>
-
-> GitHub language statistics reflect public repository content and do not represent my complete technical experience.
-
----
-
 ## Let's Connect
 
 I am open to opportunities and technical discussions in:
 
 **Control Engineering · Industrial Automation · Robotics · Autonomous Systems · Simulation · Test and Validation**
 
-- Portfolio: [anandilliveettilsuresh.netlify.app](https://anandilliveettilsuresh.netlify.app/)
+- Portfolio: [anandilliveettilsureshh.netlify.app](https://anandilliveettilsureshh.netlify.app/)
 - LinkedIn: [linkedin.com/in/anandislinked](https://www.linkedin.com/in/anandislinked)
 - Email: [anand.illiveettil.suresh@gmail.com](mailto:anand.illiveettil.suresh@gmail.com)
 
@@ -271,7 +276,5 @@ I am open to opportunities and technical discussions in:
 <div align="center">
 
 ### Engineering intelligent systems from sensing and control to autonomy.
-
-![Profile Views](https://komarev.com/ghpvc/?username=Vibemaniac007&style=flat-square)
 
 </div>
