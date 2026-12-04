@@ -39,7 +39,7 @@ I am currently seeking a **mandatory internship** in control engineering, automa
 
 ## 🏆 Hackathons
 
-**Best Technical Solution, Healthcare Hackathon Bayern 2026 (Munich).** Our team won with [PraxisPulse](https://github.com/Vibemaniac007/hackathon-portfolio), a crisis-communication app and live dashboard for medical practices.
+**Best Technical Solution, [Healthcare Hackathon Bavaria 2026](https://www.bayern-innovativ.de/en/events-dates/health/detail/healthcare-hackathon-bavaria-hack-until-the-doctor-comes-november/)**, hosted by **Microsoft** (host and technical partner) in Munich. Our team won with [PraxisPulse](https://github.com/Vibemaniac007/hackathon-portfolio), a crisis-communication app and live dashboard for medical practices.
 
 My part was the complete backend and frontend development:
 
